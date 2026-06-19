@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/ScreenRoot"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/header_icon_image_view"
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    android:contentDescription="@string/network_icon_description"
+                    android:src="@drawable/ic_library" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/TitleText"
+                        android:text="@string/main_title_landscape" />
+
+                    <TextView
+                        style="@style/BodyText"
+                        android:text="@string/main_subtitle" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/cat_image_view"
+                style="@style/ImagePreview"
+                android:layout_height="260dp" />
+
+            <TextView
+                android:id="@+id/cat_info_text_view"
+                style="@style/InfoPanel"
+                android:layout_marginTop="12dp"
+                android:text="@string/cat_info_placeholder" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/SectionTitleText"
+                android:text="@string/navigation_block_title" />
+
+            <LinearLayout
+                style="@style/ThemePanel"
+                android:layout_marginTop="8dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/status_text_view"
+                    style="@style/BodyText" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/button_prev"
+                        style="@style/SecondaryButton"
+                        android:layout_width="0dp"
+                        android:layout_marginEnd="6dp"
+                        android:layout_marginTop="0dp"
+                        android:layout_weight="1"
+                        android:text="@string/button_prev" />
+
+                    <Button
+                        android:id="@+id/button_next"
+                        style="@style/PrimaryButton"
+                        android:layout_width="0dp"
+                        android:layout_marginStart="6dp"
+                        android:layout_marginTop="0dp"
+                        android:layout_weight="1"
+                        android:text="@string/button_next" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/button_compare"
+                    style="@style/SecondaryButton"
+                    android:text="@string/button_compare" />
+
+                <Button
+                    android:id="@+id/button_clear_cache"
+                    style="@style/SecondaryButton"
+                    android:text="@string/button_clear_cache" />
+
+                <TextView
+                    android:id="@+id/cache_status_text_view"
+                    style="@style/BodyText"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/panel_background"
+                    android:padding="10dp" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/SectionTitleText"
+                android:layout_marginTop="14dp"
+                android:text="@string/comparison_block_title" />
+
+            <LinearLayout
+                style="@style/ThemePanel"
+                android:layout_marginTop="8dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/comparison_text_view"
+                    style="@style/BodyText" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/BodyText"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/panel_background"
+                android:padding="12dp"
+                android:text="@string/lab_summary" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

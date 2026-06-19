@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ЛР8: сетевое взаимодействие</string>
+    <string name="main_title">Сетевое взаимодействие</string>
+    <string name="main_title_landscape">ЛР8: The Cat API, Volley и кэш</string>
+    <string name="main_subtitle">REST-запросы к The Cat API, загрузка изображений, LruCache и контрольная проверка OkHttp</string>
+    <string name="navigation_block_title">Навигация и сетевые запросы</string>
+    <string name="comparison_block_title">Сравнение запросов</string>
+    <string name="button_prev">Назад</string>
+    <string name="button_next">Следующий кот</string>
+    <string name="button_compare">Сравнить</string>
+    <string name="button_clear_cache">Очистить кэш</string>
+    <string name="status_waiting">Приложение готово: нажмите «Следующий кот», чтобы выполнить GET-запрос через Volley.</string>
+    <string name="status_loading_metadata">Выполняется GET-запрос к The Cat API через Volley.</string>
+    <string name="status_loading_image">Метаданные получены. Загружается изображение через ImageRequest.</string>
+    <string name="status_loaded">Изображение загружено и помещено в кэш памяти. Время загрузки: %1$d мс.</string>
+    <string name="status_cached">Изображение восстановлено из LruCache без повторного сетевого запроса.</string>
+    <string name="status_no_previous">Предыдущего изображения пока нет.</string>
+    <string name="status_cache_cleared">Кэш памяти очищен. История идентификаторов сохранена.</string>
+    <string name="cat_info_placeholder">Здесь появится идентификатор и размер изображения из ответа API.</string>
+    <string name="cat_info_template">ID: %1$s\nURL: %2$s\nРазмер: %3$d x %4$d px\nИсточник: %5$s</string>
+    <string name="source_network">сеть</string>
+    <string name="source_cache">кэш памяти</string>
+    <string name="cache_template">История: %1$d изображ.; текущая позиция: %2$d; объектов в LruCache: %3$d.</string>
+    <string name="cache_empty">Кэш пуст. После первой загрузки здесь появится статистика.</string>
+    <string name="comparison_waiting">Кнопка «Сравнить» выполнит два GET-запроса к одному endpoint: сначала через Volley, затем через OkHttp в рабочем потоке.</string>
+    <string name="comparison_running">Выполняется контрольное сравнение Volley и OkHttp.</string>
+    <string name="measurement_result">%1$d мс, %2$d байт</string>
+    <string name="measurement_failed">запрос не выполнен</string>
+    <string name="comparison_template">Volley: %1$s\nOkHttp: %2$s\nВывод: %3$s</string>
+    <string name="comparison_conclusion_okhttp">В этом запуске OkHttp оказался быстрее, но Volley удобнее для очереди запросов, ImageRequest и кэширования в UI-сценарии.</string>
+    <string name="comparison_conclusion_volley">В этом запуске Volley оказался быстрее и лучше подходит для текущего UI-сценария с очередью запросов и загрузкой изображений.</string>
+    <string name="comparison_conclusion_equal">Время получилось близким; для этой лабораторной важнее удобство Volley при работе с JSON, изображениями и кэшем.</string>
+    <string name="error_template">Ошибка сетевого взаимодействия: %1$s</string>
+    <string name="error_no_connection">нет подключения к сети</string>
+    <string name="error_timeout">превышено время ожидания ответа</string>
+    <string name="error_http">сервер вернул HTTP %1$d</string>
+    <string name="error_unknown">не удалось обработать ответ API</string>
+    <string name="cat_image_description">Изображение кота, полученное из The Cat API</string>
+    <string name="network_icon_description">Иконка сетевого приложения</string>
+    <string name="lab_summary">В приложении реализованы GET-запросы REST API через Volley, асинхронная загрузка изображений, сжатие bitmap, LruCache для возврата назад и обработка сетевых ошибок. Дополнительно добавлен короткий замер Volley и OkHttp для сравнительной части отчета.</string>
+</resources>

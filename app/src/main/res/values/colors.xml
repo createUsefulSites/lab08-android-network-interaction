@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="windowBackground">#F5F7FA</color>
+    <color name="panelBackground">#FFFFFF</color>
+    <color name="primaryColor">#256D85</color>
+    <color name="primaryColorDark">#16495B</color>
+    <color name="accentColor">#6D7D2B</color>
+    <color name="textColorPrimary">#172026</color>
+    <color name="textColorSecondary">#5D6973</color>
+    <color name="dividerColor">#D6DEE5</color>
+    <color name="buttonTextColor">#FFFFFF</color>
+    <color name="selectedListColor">#E8F2F6</color>
+    <color name="imagePlaceholderColor">#E9EEF2</color>
+</resources>
